@@ -1,0 +1,6 @@
+{
+  "name": "RaporLayout Fixer",
+  "description": "Aplikasi lokal 100% client-side untuk merapikan tata letak PDF e-Rapor secara lossless vektor sebelum dicetak, lengkap dengan skala presisi, koreksi margin, dan Smart Page Stitching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
